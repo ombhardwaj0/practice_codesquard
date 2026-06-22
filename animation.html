@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    .box{
+        background-color:red;
+        width: 200px;
+        border: 2px;
+        height: 200px;
+        border-radius:41% 56% 67% 37%;
+        align-items: center;
+        display: flex;
+        filter: blur(10px);
+        background: linear-gradient(to bottom,orange,indigo);
+        align-items: center;
+        opacity: 0.9;
+        
+    
+        
+    }
+  
+    .floating-card{
+        position:absolute;
+        border-radius : 16px;
+        padding:10px 20px ;
+        background-color: black;
+        color:white;
+        z-index: 2;
+         animation:rotatebox 3s ease-in infinite;
+    }
+    .card-1{top:30px;
+    left:10px;
+animation-delay: 0s;}
+ .card-2{top:130px;
+    left:240px;
+animation-delay: 1.4s;}
+ .card-3{top:230px;
+    left:10px;
+animation-delay: 2.4s;}
+     @keyframes rotatebox{
+        0%{
+            transform:translateY(0px);
+        }
+        50%{
+            transform:translateY(-16px);
+        
+    }
+}
+</style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="hero section">
+        <div class=" floating-card card-1">Kalideha</div>
+        <div class="floating-card card-2">Vrindavan</div>
+        <div class="floating-card card-3">Banke Bihari</div>
+    </div>
+    
+</body>
+</html>
